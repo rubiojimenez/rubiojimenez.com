@@ -23,7 +23,7 @@
   --profile-pic: 81px;
   --profile-row-h: calc(var(--profile-pic) / 0.64);
   --line: 1px;
-  --figure-maxw: 300px;
+  --figure-maxw: 350px;
   --radius-sm: 5px;
 }
 
@@ -241,12 +241,12 @@ li {
 }
 
 .post-figure {
-  margin: 1px 0;
+  margin: 25px 0 15px;
   text-align: center;
 }
 
-.entry > .post-figure {
-  margin: 25px 0 15px;
+.post-gallery > .post-figure {
+  margin: 1px 0;
 }
 
 .post-figure img {
@@ -258,20 +258,18 @@ li {
 }
 
 .post-figure--wide img {
-  width: 80%;
-  max-width: 750px;
+  max-width: none;
 }
 
 .post-figure figcaption {
-  margin-top: 5px;
+  max-width: var(--figure-maxw);
+  margin: 5px auto 0;
   color: var(--muted);
   font-size: 0.95rem;
 }
 
-.post-figure .caption-narrow {
-  max-width: var(--figure-maxw);
-  margin: 5px auto 0;
-  text-wrap: pretty;
+.post-figure--wide figcaption {
+  max-width: none;
 }
 
 /* Footer */
