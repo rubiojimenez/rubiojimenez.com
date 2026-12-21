@@ -223,6 +223,10 @@ li {
   margin-top: -20pt;
 }
 
+.post-meta {
+  margin-bottom: 1.5em;
+}
+
 /* Figures and galleries */
 
 .post-gallery {
