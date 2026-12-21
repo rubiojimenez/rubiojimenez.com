@@ -269,9 +269,9 @@ li {
 }
 
 .post-figure .caption-narrow {
-  max-width: 400px;
+  max-width: var(--figure-maxw);
   margin: 5px auto 0;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 
 /* Footer */
