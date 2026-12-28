@@ -157,7 +157,7 @@ nav {
 nav ul {
   display: flex;
   justify-content: center;
-  gap: 1rem;
+  gap: 0.8rem;
   margin: 0;
   padding: 0.35rem 1rem;
   overflow-x: auto;
@@ -209,22 +209,28 @@ li {
   border-top: var(--line) solid var(--bar-border);
 }
 
-.archive h4 {
-  margin-top: -0.5em;
+.archive h3 {
+  margin-bottom: 0.5rem;
 }
 
 .archive ul {
-  margin-top: -0.75em;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.archive + .archive {
-  margin-top: -20pt;
-}
-
 .post-meta {
   margin-bottom: 1.5em;
+}
+
+.back-to-top {
+  float: right;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+main > section:first-of-type .back-to-top {
+  display: none;
 }
 
 /* Figures and galleries */
