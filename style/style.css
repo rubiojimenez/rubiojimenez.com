@@ -210,13 +210,35 @@ li {
 }
 
 .archive h3 {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.85rem;
 }
 
 .archive ul {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.archive li {
+  margin-bottom: 0.85rem;
+}
+
+.archive li > a {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.entry-summary {
+  display: block;
+  color: #2b302d;
+  font-size: 0.88rem;
+}
+
+.entry-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-style: italic;
 }
 
 .post-meta {
@@ -226,11 +248,17 @@ li {
 .feed-note {
   margin: 1.2rem 0 0;
   color: var(--muted);
+  font-size: 0.88rem;
   text-align: center;
 }
 
-.feed-note + section {
+.feed-note + section,
+section + .feed-note {
   margin-top: 2rem;
+}
+
+main > .feed-note:last-child {
+  margin-bottom: 1.2rem;
 }
 
 .back-to-top {
