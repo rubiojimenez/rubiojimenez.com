@@ -256,11 +256,16 @@ section + .feed-note {
   margin-top: 2rem;
 }
 
+section > .feed-note {
+  margin: 0 0 1.5rem;
+}
+
 main > .feed-note:last-child {
   margin-bottom: 1.2rem;
 }
 
-.back-to-top {
+.back-to-top,
+.back-link {
   float: right;
   color: var(--muted);
   font-size: 0.82rem;
@@ -268,6 +273,41 @@ main > .feed-note:last-child {
 
 main > section:first-of-type .back-to-top {
   display: none;
+}
+
+.timeline {
+  margin: 1rem 0 0;
+  padding: 0 0 0 1.25rem;
+  border-left: var(--line) solid var(--bar-border);
+  list-style: none;
+}
+
+.timeline > li {
+  position: relative;
+  margin-bottom: 1.2rem;
+}
+
+.timeline > li::before {
+  content: "";
+  position: absolute;
+  top: 0.45em;
+  left: calc(-1.25rem - 4px);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline-date {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.timeline-place {
+  display: block;
+  color: var(--muted);
 }
 
 /* Figures and galleries */
