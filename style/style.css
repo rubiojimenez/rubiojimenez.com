@@ -50,16 +50,15 @@ body::after {
   position: fixed;
   inset-block: 0;
   z-index: 0;
-  width: var(--line);
-  background: var(--bar-border);
+  border-left: var(--line) solid var(--bar-border);
 }
 
 body::before {
-  left: max(0px, calc(50% - var(--maxw) / 2 - var(--line)));
+  right: min(50% + var(--maxw) / 2, 100% - var(--line));
 }
 
 body::after {
-  right: max(0px, calc(50% - var(--maxw) / 2 - var(--line)));
+  left: min(50% + var(--maxw) / 2, 100% - var(--line));
 }
 
 ::selection {
